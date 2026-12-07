@@ -1,0 +1,673 @@
+import { Question } from "../../types/cat";
+
+export const TWK_PACK1_QUESTIONS: Question[] = [
+  // 1-6: Nasionalisme
+  {
+    id: "p1-twk-01",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-nasionalisme",
+    topicName: "Nasionalisme",
+    difficulty: "reguler",
+    prompt:
+      "Dalam rapat pengadaan perlengkapan kantor instansi daerah, Anda menemukan bahwa produk dalam negeri dengan sertifikat TKDN tinggi memiliki kualitas setara dengan merek impor, tetapi harganya sedikit lebih mahal 3 persen dalam batas pagu anggaran. Sikap yang mencerminkan nasionalisme ASN adalah ...",
+    options: [
+      { key: "A", text: "Memilih merek impor agar anggaran terlihat paling hemat di laporan." },
+      { key: "B", text: "Merekomendasikan produk dalam negeri ber-TKDN tinggi untuk mendukung kemandirian industri nasional." },
+      { key: "C", text: "Menunda pengadaan sampai harga produk lokal turun menyamai produk impor." },
+      { key: "D", text: "Membagi pengadaan secara merata agar tidak memicu perdebatan di panitia." },
+      { key: "E", text: "Menyerahkan keputusan sepenuhnya kepada penyedia barang." },
+    ],
+    correctOption: "B",
+    explanation:
+      "Mengutamakan penggunaan produk dalam negeri ber-TKDN sesuai regulasi pengadaan pemerintah adalah wujud nyata nasionalisme ekonomi guna memperkuat industri dan lapangan kerja nasional.",
+    quickTip: "Pada soal pengadaan atau konsumsi produk, pilih opsi yang memprioritaskan produk dalam negeri selama memenuhi spesifikasi dan ketentuan.",
+    source: "builtin",
+  },
+  {
+    id: "p1-twk-02",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-nasionalisme",
+    topicName: "Nasionalisme",
+    difficulty: "reguler",
+    prompt:
+      "Kongres Pemuda II tanggal 28 Oktober 1928 menghasilkan ikrar Sumpah Pemuda. Makna strategis terpenting peristiwa tersebut bagi pembentukan nasionalisme Indonesia modern adalah ...",
+    options: [
+      { key: "A", text: "Menghapus seluruh budaya daerah agar terbentuk satu budaya seragam." },
+      { key: "B", text: "Menegaskan kesepakatan lintas suku dan daerah untuk bersatu dalam satu tanah air, bangsa, dan bahasa persatuan." },
+      { key: "C", text: "Membentuk organisasi militer pemuda untuk melakukan perlawanan fisik serentak." },
+      { key: "D", text: "Menolak seluruh kerja sama pendidikan dengan pihak luar negeri." },
+      { key: "E", text: "Menetapkan bentuk pemerintahan federal di seluruh wilayah Hindia Belanda." },
+    ],
+    correctOption: "B",
+    explanation:
+      "Sumpah Pemuda menandai peralihan perjuangan yang sebelumnya bersifat kedaerahan menjadi gerakan nasional yang mengikat satu tanah air, satu bangsa, dan bahasa Indonesia sebagai bahasa persatuan tanpa menghapus kekayaan daerah.",
+    quickTip: "Sumpah Pemuda = pengikat identitas nasional (bertanah air satu, berbangsa satu, berbahasa persatuan), bukan penyeragaman budaya.",
+    source: "builtin",
+  },
+  {
+    id: "p1-twk-03",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-nasionalisme",
+    topicName: "Nasionalisme",
+    difficulty: "reguler",
+    prompt:
+      "Sebuah media sosial lokal menyebarkan potongan berita yang membenturkan kebijakan pemerintah pusat dan daerah hingga memicu sentimen kedaerahan. Sebagai warga negara yang berjiwa nasionalis, langkah pertama yang paling tepat adalah ...",
+    options: [
+      { key: "A", text: "Langsung membela daerah asal di kolom komentar agar harga diri daerah terjaga." },
+      { key: "B", text: "Memverifikasi kebenaran berita melalui sumber resmi dan tidak ikut menyebarkan narasi yang memecah belah." },
+      { key: "C", text: "Memblokir seluruh akun berita yang membahas kebijakan pemerintah." },
+      { key: "D", text: "Menyebarkan ulang potongan berita itu untuk menanyakan kebenarannya ke grup keluarga." },
+      { key: "E", text: "Mengabaikan kejadian tersebut karena bukan tugas pribadi." },
+    ],
+    correctOption: "B",
+    explanation:
+      "Nasionalisme di era digital menuntut kehati-hatian memverifikasi fakta agar tidak memperkeruh polarisasi suku maupun daerah yang merusak persatuan nasional.",
+    quickTip: "Hadapi isu pemecah belah dengan cek fakta resmi dan tahan penyebaran ulang.",
+    source: "builtin",
+  },
+  {
+    id: "p1-twk-04",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-nasionalisme",
+    topicName: "Nasionalisme",
+    difficulty: "reguler",
+    prompt:
+      "Organisasi Budi Utomo yang berdiri pada 20 Mei 1908 diperingati sebagai Hari Kebangkitan Nasional karena menjadi tonggak awal ...",
+    options: [
+      { key: "A", text: "Perjuangan kemerdekaan berbasis organisasi modern, pendidikan, dan kesadaran kebangsaan." },
+      { key: "B", text: "Berdirinya partai politik pertama yang mengikuti pemilu kolonial." },
+      { key: "C", text: "Pembentukan tentara rakyat di seluruh kepulauan Nusantara." },
+      { key: "D", text: "Penandatanganan perjanjian pengakuan kedaulatan di tingkat internasional." },
+      { key: "E", text: "Penggunaan bahasa Melayu sebagai satu-satunya bahasa pengantar sekolah dasar." },
+    ],
+    correctOption: "A",
+    explanation:
+      "Budi Utomo mempelopori perjuangan terorganisasi secara modern melalui pendidikan dan penguatan martabat bangsa, mengawali era pergerakan nasional.",
+    quickTip: "1908 Budi Utomo = organisasi modern & pendidikan; 1928 Sumpah Pemuda = ikrar persatuan.",
+    source: "builtin",
+  },
+  {
+    id: "p1-twk-05",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-nasionalisme",
+    topicName: "Nasionalisme",
+    difficulty: "reguler",
+    prompt:
+      "Perbedaan mendasar antara semangat nasionalisme yang sehat dengan chauvinisme terletak pada cara pandang terhadap bangsa lain, yaitu ...",
+    options: [
+      { key: "A", text: "Nasionalisme hanya mencintai produk lokal tanpa mengenal teknologi asing." },
+      { key: "B", text: "Nasionalisme mencintai tanah air secara proporsional serta menghormati kesetaraan antarbangsa, sedangkan chauvinisme merendahkan bangsa lain." },
+      { key: "C", text: "Chauvinisme mendorong kerja sama ekonomi regional yang setara." },
+      { key: "D", text: "Nasionalisme menolak pertukaran pelajar demi menjaga kemurnian budaya." },
+      { key: "E", text: "Keduanya sama-sama memandang bangsa sendiri unggul secara mutlak atas bangsa lain." },
+    ],
+    correctOption: "B",
+    explanation:
+      "Nasionalisme Indonesia berakar pada kemanusiaan yang adil dan beradab (Sila ke-2), sehingga mencintai bangsa sendiri tanpa memandang rendah atau memusuhi bangsa lain (anti-chauvinisme).",
+    quickTip: "Nasionalisme Indonesia = cinta tanah air + menghormati kemanusiaan universal.",
+    source: "builtin",
+  },
+  {
+    id: "p1-twk-06",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-nasionalisme",
+    topicName: "Nasionalisme",
+    difficulty: "reguler",
+    prompt:
+      "Seorang tenaga kesehatan ASN mengajukan diri bertugas di wilayah tertinggal, terdepan, dan terluar (3T) guna memastikan layanan imunisasi anak merata seperti di kota besar. Sikap tersebut paling tepat mencerminkan nilai ...",
+    options: [
+      { key: "A", text: "Primordialisme untuk membangun daerah kelahiran." },
+      { key: "B", text: "Nasionalisme melalui pengabdian nyata demi pemerataan kesejahteraan warga bangsa." },
+      { key: "C", text: "Kosmpolitanisme tanpa ikatan wilayah administrasi." },
+      { key: "D", text: "Individualisme profesional demi insentif tunjangan daerah terpencil." },
+      { key: "E", text: "Etnosentrisme untuk memperkenalkan budaya kota ke daerah perbatasan." },
+    ],
+    correctOption: "B",
+    explanation:
+      "Kesediaan mengabdi di wilayah 3T demi memastikan hak kesehatan warga di seluruh pelosok negeri menunjukkan komitmen nyata terhadap persatuan dan kepentingan nasional.",
+    quickTip: "Pengabdian di wilayah perbatasan/3T untuk kepentingan publik = wujud nasionalisme.",
+    source: "builtin",
+  },
+
+  // 7-12: Integritas
+  {
+    id: "p1-twk-07",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-integritas",
+    topicName: "Integritas",
+    difficulty: "reguler",
+    prompt:
+      "Setelah menyelesaikan proses perizinan usaha sesuai prosedur dan tanpa biaya tambahan, seorang pemohon mengirimkan bingkisan makanan mahal ke rumah petugas pelayanan sebagai ucapan terima kasih pribadi. Tindakan petugas yang paling berintegritas adalah ...",
+    options: [
+      { key: "A", text: "Menerima bingkisan tersebut karena dikirim ke rumah di luar jam kerja." },
+      { key: "B", text: "Membagikannya ke seluruh staf kantor agar tidak dinikmati sendiri." },
+      { key: "C", text: "Menolak secara sopan dan menjelaskan aturan antigratifikasi, atau melaporkan kepada Unit Pengendalian Gratifikasi jika tidak dapat ditolak langsung." },
+      { key: "D", text: "Menerimanya asalkan nilainya diperkirakan di bawah satu juta rupiah." },
+      { key: "E", text: "Menitipkannya kepada petugas keamanan agar dikembalikan pekan depan tanpa catatan." },
+    ],
+    correctOption: "C",
+    explanation:
+      "Dalam UU Nomor 20 Tahun 2001, pemberian yang berhubungan dengan jabatan merupakan gratifikasi. Petugas wajib menolak secara santun atau melaporkannya ke UPG/KPK maksimal 30 hari kerja apabila diterima dalam kondisi tidak dapat ditolak.",
+    quickTip: "Gratifikasi terkait jabatan tetap terlarang meskipun diserahkan setelah layanan selesai atau dikirim ke rumah.",
+    source: "builtin",
+  },
+  {
+    id: "p1-twk-08",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-integritas",
+    topicName: "Integritas",
+    difficulty: "reguler",
+    prompt:
+      "Anda ditunjuk menjadi ketua tim penilai proposal hibah daerah. Saat berkas masuk, salah satu proposal diajukan oleh lembaga yang diketuai kakak kandung Anda. Langkah yang sesuai dengan prinsip integritas dan pencegahan benturan kepentingan adalah ...",
+    options: [
+      { key: "A", text: "Tetap menilai secara diam-diam dengan berusaha bersikap objektif." },
+      { key: "B", text: "Meloloskan proposal kakak jika dokumen administrasinya lengkap." },
+      { key: "C", text: "Mendeklarasikan hubungan kekerabatan secara tertulis kepada atasan dan mengundurkan diri dari penilaian berkas tersebut." },
+      { key: "D", text: "Meminta kakak menarik proposal agar reputasi keluarga tetap bersih." },
+      { key: "E", text: "Menilai berkas kakak lebih ketat dari peserta lain supaya tampak adil." },
+    ],
+    correctOption: "C",
+    explanation:
+      "Prinsip pengelolaan benturan kepentingan mewajibkan pejabat yang berpotensi memiliki afiliasi keluarga untuk mengungkapkan secara terbuka (disclosure) dan menarik diri (recuse) dari proses pengambilan keputusan.",
+    quickTip: "Saat muncul hubungan keluarga/afiliasi pada seleksi atau tender: ungkapkan tertulis dan tarik diri dari penilaian.",
+    source: "builtin",
+  },
+  {
+    id: "p1-twk-09",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-integritas",
+    topicName: "Integritas",
+    difficulty: "reguler",
+    prompt:
+      "Sembilan nilai antikorupsi yang dirumuskan KPK terbagi menjadi nilai inti, nilai sikap, dan nilai etos kerja. Manakah kelompok berikut yang seluruhnya termasuk nilai inti integritas antikorupsi?",
+    options: [
+      { key: "A", text: "Jujur, disiplin, dan tanggung jawab" },
+      { key: "B", text: "Kerja keras, sederhana, dan mandiri" },
+      { key: "C", text: "Adil, berani, dan peduli" },
+      { key: "D", text: "Ramah, santun, dan terbuka" },
+      { key: "E", text: "Cepat, tepat, dan hemat" },
+    ],
+    correctOption: "A",
+    explanation:
+      "KPK mengelompokkan 9 nilai antikorupsi menjadi 3 kelompok: Nilai Inti (Jujur, Disiplin, Tanggung Jawab), Nilai Etos Kerja (Mandiri, Kerja Keras, Sederhana), dan Nilai Sikap (Berani, Peduli, Adil).",
+    quickTip: "Jembatan keledai 9 nilai KPK: Inti = JuDiTang (Jujur, Disiplin, Tanggung jawab); Etos = MaKeSa (Mandiri, Kerja keras, Sederhana); Sikap = BePeA (Berani, Peduli, Adil).",
+    source: "builtin",
+  },
+  {
+    id: "p1-twk-10",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-integritas",
+    topicName: "Integritas",
+    difficulty: "reguler",
+    prompt:
+      "Batas waktu pelaporan penerimaan gratifikasi kepada Komisi Pemberantasan Korupsi (KPK) oleh penyelenggara negara atau pegawai negeri agar tidak diancam pidana adalah paling lambat ...",
+    options: [
+      { key: "A", text: "7 hari kerja sejak tanggal penerimaan" },
+      { key: "B", text: "14 hari kalender sejak tanggal penerimaan" },
+      { key: "C", text: "30 hari kerja terhitung sejak tanggal gratifikasi diterima" },
+      { key: "D", text: "60 hari kerja sejak akhir tahun anggaran" },
+      { key: "E", text: "90 hari kalender sejak penetapan LHKPN" },
+    ],
+    correctOption: "C",
+    explanation:
+      "Berdasarkan Pasal 12C ayat (2) UU Nomor 20 Tahun 2001, laporan penerimaan gratifikasi wajib disampaikan kepada KPK paling lambat 30 hari kerja terhitung sejak tanggal gratifikasi tersebut diterima.",
+    quickTip: "Batas lapor gratifikasi ke KPK = 30 hari kerja (bukan hari kalender).",
+    source: "builtin",
+  },
+  {
+    id: "p1-twk-11",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-integritas",
+    topicName: "Integritas",
+    difficulty: "reguler",
+    prompt:
+      "Seorang pegawai mengetahui rekan satu bidangnya sering memalsukan tanda tangan daftar hadir rapat untuk memperoleh uang saku perjalanan dinas fiktif. Sikap integritas yang paling tepat dilakukan pegawai tersebut adalah ...",
+    options: [
+      { key: "A", text: "Ikut menandatangani daftar hadir karena sudah menjadi kebiasaan lama." },
+      { key: "B", text: "Menegur secara langsung dan melaporkan indikasi penyimpangan tersebut melalui sistem pelaporan pelanggaran (whistleblowing system) instansi." },
+      { key: "C", text: "Mendiamkan hal itu agar suasana kerja tetap harmonis." },
+      { key: "D", text: "Menyebarkan bukti tanda tangan ke media sosial publik." },
+      { key: "E", text: "Meminta jatah bagian agar mau menjaga rahasia." },
+    ],
+    correctOption: "B",
+    explanation:
+      "Perjalanan dinas fiktif merupakan tindak pidana korupsi yang merugikan keuangan negara. Pegawai berintegritas menolak terlibat dan menempuh jalur pengaduan internal resmi (WBS/APIP).",
+    quickTip: "Laporkan kecurangan keuangan negara melalui jalur resmi internal (WBS/Inspektorat), bukan media sosial atau mendiamkannya.",
+    source: "builtin",
+  },
+  {
+    id: "p1-twk-12",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-integritas",
+    topicName: "Integritas",
+    difficulty: "reguler",
+    prompt:
+      "Gaya hidup sederhana bagi seorang ASN merupakan bagian dari nilai integritas antikorupsi karena dapat ...",
+    options: [
+      { key: "A", text: "Membatasi hak pegawai untuk memiliki tabungan pribadi." },
+      { key: "B", text: "Menekan dorongan konsumtif yang berisiko memicu penyalahgunaan wewenang dan penerimaan suap." },
+      { key: "C", text: "Mengurangi kewajiban instansi membayarkan tunjangan kinerja." },
+      { key: "D", text: "Menunjukkan bahwa seluruh pegawai memiliki penghasilan yang persis sama." },
+      { key: "E", text: "Menghilangkan kebutuhan audit keuangan daerah." },
+    ],
+    correctOption: "B",
+    explanation:
+      "Kesederhanaan adalah benteng psikologis pegawai agar hidup sesuai kemampuan penghasilan sah sehingga tidak tergoda melakukan pungli, suap, atau mark-up anggaran.",
+    quickTip: "Kesederhanaan mencegah perilaku hidup di atas kemampuan sah yang kerap menjadi pemicu korupsi.",
+    source: "builtin",
+  },
+
+  // 13-18: Bela Negara
+  {
+    id: "p1-twk-13",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-bela-negara",
+    topicName: "Bela Negara",
+    difficulty: "reguler",
+    prompt:
+      "Dasar hukum konstitusional yang menegaskan bahwa setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara tercantum dalam UUD NRI Tahun 1945 pada ...",
+    options: [
+      { key: "A", text: "Pasal 26 ayat (1)" },
+      { key: "B", text: "Pasal 27 ayat (3)" },
+      { key: "C", text: "Pasal 28A" },
+      { key: "D", text: "Pasal 31 ayat (1)" },
+      { key: "E", text: "Pasal 33 ayat (2)" },
+    ],
+    correctOption: "B",
+    explanation:
+      "Pasal 27 ayat (3) UUD 1945 berbunyi: 'Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara.' Sementara Pasal 30 ayat (1) mengatur usaha pertahanan dan keamanan negara.",
+    quickTip: "Pasal 27(3) = Pembelaan negara; Pasal 30(1) = Pertahanan dan keamanan negara (Sishankamrata).",
+    source: "builtin",
+  },
+  {
+    id: "p1-twk-14",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-bela-negara",
+    topicName: "Bela Negara",
+    difficulty: "reguler",
+    prompt:
+      "Sistem pertahanan dan keamanan rakyat semesta (Sishankamrata) yang diatur dalam Pasal 30 ayat (2) UUD 1945 menempatkan TNI dan Polri sebagai komponen apa, serta rakyat sebagai komponen apa?",
+    options: [
+      { key: "A", text: "TNI dan Polri sebagai kekuatan cadangan; rakyat sebagai kekuatan utama." },
+      { key: "B", text: "TNI dan Polri sebagai kekuatan utama; rakyat sebagai kekuatan pendukung." },
+      { key: "C", text: "TNI sebagai kekuatan utama; Polri dan rakyat sebagai komponen cadangan." },
+      { key: "D", text: "Rakyat sebagai komponen utama di wilayah laut; TNI di wilayah darat." },
+      { key: "E", text: "TNI, Polri, dan pemerintah daerah seluruhnya berstatus kekuatan pendukung." },
+    ],
+    correctOption: "B",
+    explanation:
+      "Pasal 30 ayat (2) UUD 1945 menyebutkan usaha pertahanan dan keamanan negara dilaksanakan melalui Sishankamrata oleh TNI dan Kepolisian Negara RI sebagai kekuatan utama, dan rakyat sebagai kekuatan pendukung.",
+    quickTip: "Dalam Pasal 30(2) UUD 1945: TNI & Polri = kekuatan utama, Rakyat = kekuatan pendukung.",
+    source: "builtin",
+  },
+  {
+    id: "p1-twk-15",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-bela-negara",
+    topicName: "Bela Negara",
+    difficulty: "reguler",
+    prompt:
+      "Seorang analis keamanan siber pemerintah secara rutin menambal celah keamanan server layanan kependudukan dan melatih pegawai mengenali tautan phishing. Upaya tersebut merupakan wujud bela negara menghadapi ancaman ...",
+    options: [
+      { key: "A", text: "Agresi militer konvensional dari negara tetangga." },
+      { key: "B", text: "Ancaman nirmiliter berdimensi teknologi dan keamanan data publik." },
+      { key: "C", text: "Pemberontakan bersenjata di wilayah perbatasan." },
+      { key: "D", text: "Pelanggaran wilayah udara nasional." },
+      { key: "E", text: "Sabotase logistik di jalur pelayaran." },
+    ],
+    correctOption: "B",
+    explanation:
+      "Dalam konsepsi pertahanan negara modern, serangan siber, kebocoran data warga, dan disinformasi digital tergolong ancaman nirmiliter (non-militer) yang harus ditangani melalui profesi masing-masing.",
+    quickTip: "Pengamanan data, riset teknologi, ketahanan pangan, dan literasi digital = bela negara terhadap ancaman nirmiliter.",
+    source: "builtin",
+  },
+  {
+    id: "p1-twk-16",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-bela-negara",
+    topicName: "Bela Negara",
+    difficulty: "reguler",
+    prompt:
+      "Ketaatan wajib pajak melaporkan SPT tepat waktu serta kepatuhan membayar pajak sesuai ketentuan merupakan contoh implementasi nilai dasar bela negara berupa ...",
+    options: [
+      { key: "A", text: "Kemampuan awal bela negara secara fisik" },
+      { key: "B", text: "Rela berkorban untuk bangsa dan negara melalui kontribusi pembangunan" },
+      { key: "C", text: "Pelatihan dasar kemiliteran wajib" },
+      { key: "D", text: "Fanatisme golongan ekonomi" },
+      { key: "E", text: "Isolasionisme ekonomi nasional" },
+    ],
+    correctOption: "B",
+    explanation:
+      "Membayar pajak dengan jujur menuntut kesediaan berkontribusi materiil demi pembiayaan fasilitas publik dan pertahanan negara, yang selaras dengan nilai rela berkorban serta sadar berbangsa dan bernegara.",
+    quickTip: "Pajak jujur dan donor darah/relawan bencana = rela berkorban dalam lingkup sipil.",
+    source: "builtin",
+  },
+  {
+    id: "p1-twk-17",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-bela-negara",
+    topicName: "Bela Negara",
+    difficulty: "reguler",
+    prompt:
+      "Berikut ini yang BUKAN termasuk lima nilai dasar bela negara sesuai UU Nomor 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara adalah ...",
+    options: [
+      { key: "A", text: "Cinta tanah air" },
+      { key: "B", text: "Sadar berbangsa dan bernegara" },
+      { key: "C", text: "Setia pada Pancasila sebagai ideologi negara" },
+      { key: "D", text: "Menguasai senjata api secara mandiri di setiap rumah tangga" },
+      { key: "E", text: "Kemampuan awal bela negara" },
+    ],
+    correctOption: "D",
+    explanation:
+      "Lima nilai dasar bela negara adalah: (1) cinta tanah air, (2) sadar berbangsa dan bernegara, (3) setia pada Pancasila sebagai ideologi negara, (4) rela berkorban untuk bangsa dan negara, dan (5) kemampuan awal bela negara.",
+    quickTip: "Ingat 5 nilai dasar bela negara: Cinta Tanah Air, Sadar Berbangsa, Setia Pancasila, Rela Berkorban, Kemampuan Awal.",
+    source: "builtin",
+  },
+  {
+    id: "p1-twk-18",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-bela-negara",
+    topicName: "Bela Negara",
+    difficulty: "reguler",
+    prompt:
+      "Menjaga kebugaran jasmani, menguasai pertolongan pertama pada kecelakaan (P3K), dan aktif dalam simulasi tanggap bencana di kantor termasuk pengamalan nilai bela negara poin ...",
+    options: [
+      { key: "A", text: "Kemampuan awal bela negara" },
+      { key: "B", text: "Cinta tanah air bidang seni" },
+      { key: "C", text: "Sadar hukum tata negara" },
+      { key: "D", text: "Diplomasi luar negeri" },
+      { key: "E", text: "Kesetiakawanan internasional" },
+    ],
+    correctOption: "A",
+    explanation:
+      "Kemampuan awal bela negara meliputi kesiapan fisik dan psikis warga negara seperti menjaga kesehatan jasmani, keterampilan P3K, kesiapsiagaan bencana, dan ketahanan mental.",
+    quickTip: "Fisik sehat + P3K + siaga bencana = Kemampuan Awal Bela Negara.",
+    source: "builtin",
+  },
+
+  // 19-24: Empat Konsensus Kebangsaan
+  {
+    id: "p1-twk-19",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-konsensus",
+    topicName: "Empat Konsensus Kebangsaan",
+    difficulty: "reguler",
+    prompt:
+      "Pemerintah memperluas jangkauan bantuan subsidi listrik tepat sasaran serta membangun akses jalan desa agar hasil panen petani terserap ke pasar kota. Kebijakan tersebut paling selaras dengan pengamalan Pancasila sila ke ...",
+    options: [
+      { key: "A", text: "Pertama" },
+      { key: "B", text: "Kedua" },
+      { key: "C", text: "Ketiga" },
+      { key: "D", text: "Keempat" },
+      { key: "E", text: "Kelima" },
+    ],
+    correctOption: "E",
+    explanation:
+      "Keadilan sosial bagi seluruh rakyat Indonesia (Sila ke-5) berfokus pada pemerataan akses ekonomi, infrastruktur kesejahteraan, dan keadilan distribusi bagi masyarakat.",
+    quickTip: "Jika soal membahas distribusi kesejahteraan, ekonomi rakyat, subsidi tepat sasaran, atau fasilitas publik merata = Sila ke-5.",
+    source: "builtin",
+  },
+  {
+    id: "p1-twk-20",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-konsensus",
+    topicName: "Empat Konsensus Kebangsaan",
+    difficulty: "reguler",
+    prompt:
+      "Dalam struktur ketatanegaraan RI berdasarkan UUD 1945 pascaamandemen, lembaga yang berwenang menguji peraturan perundang-undangan di bawah undang-undang terhadap undang-undang adalah ...",
+    options: [
+      { key: "A", text: "Mahkamah Konstitusi" },
+      { key: "B", text: "Mahkamah Agung" },
+      { key: "C", text: "Komisi Yudisial" },
+      { key: "D", text: "Majelis Permusyawaratan Rakyat" },
+      { key: "E", text: "Dewan Perwakilan Daerah" },
+    ],
+    correctOption: "B",
+    explanation:
+      "Pasal 24A ayat (1) UUD 1945 menetapkan bahwa Mahkamah Agung berwenang menguji peraturan perundang-undangan di bawah undang-undang (seperti PP, Perpres, Perda) terhadap undang-undang. Pengujian UU terhadap UUD menjadi kewenangan MK.",
+    quickTip: "UU vs UUD = MK. Peraturan di bawah UU vs UU = MA.",
+    source: "builtin",
+  },
+  {
+    id: "p1-twk-21",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-konsensus",
+    topicName: "Empat Konsensus Kebangsaan",
+    difficulty: "reguler",
+    prompt:
+      "Dalam Pembukaan UUD NRI Tahun 1945 alinea keempat tercantum tujuan negara. Manakah yang merupakan tujuan negara untuk pergaulan internasional?",
+    options: [
+      { key: "A", text: "Melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia." },
+      { key: "B", text: "Memajukan kesejahteraan umum." },
+      { key: "C", text: "Mencerdaskan kehidupan bangsa." },
+      { key: "D", text: "Ikut melaksanakan ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial." },
+      { key: "E", text: "Menjaga kemurnian wilayah adat di perbatasan." },
+    ],
+    correctOption: "D",
+    explanation:
+      "Empat tujuan negara dalam Pembukaan UUD 1945 alinea IV: melindungi segenap bangsa, memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut melaksanakan ketertiban dunia (tujuan eksternal/internasional).",
+    quickTip: "Tujuan ke luar (politik luar negeri bebas aktif) = ikut melaksanakan ketertiban dunia.",
+    source: "builtin",
+  },
+  {
+    id: "p1-twk-22",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-konsensus",
+    topicName: "Empat Konsensus Kebangsaan",
+    difficulty: "reguler",
+    prompt:
+      "Pasal 1 ayat (1) UUD 1945 menegaskan 'Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik.' Makna otonomi daerah dalam kerangka NKRI tersebut adalah ...",
+    options: [
+      { key: "A", text: "Daerah memiliki kedaulatan penuh untuk membuat kebijakan pertahanan sendiri." },
+      { key: "B", text: "Pelimpahan wewenang urusan pemerintahan kepada daerah untuk mempercepat kesejahteraan tanpa memisahkan diri dari kedaulatan pusat." },
+      { key: "C", text: "Kepala daerah dapat membatalkan undang-undang nasional yang tidak disukai." },
+      { key: "D", text: "Setiap provinsi berhak mencetak mata uang lokal guna mendukung APBD." },
+      { key: "E", text: "Hubungan antara pemerintah pusat dan daerah bersifat konfederasi." },
+    ],
+    correctOption: "B",
+    explanation:
+      "Otonomi daerah dalam NKRI bersifat desentralisasi administratif dan politik lokal; kedaulatan tertinggi tetap utuh di negara kesatuan, dengan urusan absolut (pertahanan, keamanan, moneter, yustisi, politik luar negeri, agama) tetap di pemerintah pusat.",
+    quickTip: "6 urusan absolut pusat: Polugri, Pertahanan, Keamanan, Yustisi, Moneter/Fiskal Nasional, Agama.",
+    source: "builtin",
+  },
+  {
+    id: "p1-twk-23",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-konsensus",
+    topicName: "Empat Konsensus Kebangsaan",
+    difficulty: "reguler",
+    prompt:
+      "Semboyan Bhinneka Tunggal Ika berasal dari kakawin Sutasoma karya Mpu Tantular pada masa Majapahit. Prinsip yang ditekankan semboyan ini dalam tata kehidupan sosial modern adalah ...",
+    options: [
+      { key: "A", text: "Menyamakan seluruh tata cara ibadah agar tidak timbul perbedaan." },
+      { key: "B", text: "Menghargai keragaman suku, agama, bahasa, dan budaya sebagai kekuatan pemersatu bangsa." },
+      { key: "C", text: "Memberikan hak istimewa kepada kelompok budaya mayoritas di setiap kota." },
+      { key: "D", text: "Membatasi pergaulan lintas daerah agar keaslian adat tidak bercampur." },
+      { key: "E", text: "Mengharuskan setiap warga menguasai seluruh bahasa daerah." },
+    ],
+    correctOption: "B",
+    explanation:
+      "Bhinneka Tunggal Ika berarti 'berbeda-beda tetapi tetap satu jua', menegaskan bahwa keragaman bukan penghambat persatuan melainkan jati diri yang harus dihormati.",
+    quickTip: "Bhinneka Tunggal Ika = inklusif, toleran, merawat perbedaan dalam satu ikatan NKRI.",
+    source: "builtin",
+  },
+  {
+    id: "p1-twk-24",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-konsensus",
+    topicName: "Empat Konsensus Kebangsaan",
+    difficulty: "reguler",
+    prompt:
+      "Dalam rapat musyawarah warga RT untuk menentukan jadwal kerja bakti, mayoritas suara memilih hari Minggu pagi, sementara dua kepala keluarga mengusulkan pukul 07.00 agar tidak berbenturan dengan jadwal ibadah pagi mereka. Keputusan paling sesuai Sila ke-4 dan Sila ke-1 adalah ...",
+    options: [
+      { key: "A", text: "Tetap memaksa pukul 06.00 karena suara terbanyak mutlak menang." },
+      { key: "B", text: "Memusyawarahkan kompromi waktu mulai agar semua warga tetap dapat beribadah dan ikut bergotong royong." },
+      { key: "C", text: "Membatalkan kerja bakti selamanya supaya tidak ada selisih paham." },
+      { key: "D", text: "Mewajibkan dua kepala keluarga tersebut membayar denda pengganti." },
+      { key: "E", text: "Menyerahkan keputusan langsung kepada kelurahan tanpa rapat." },
+    ],
+    correctOption: "B",
+    explanation:
+      "Demokrasi Pancasila dalam Sila ke-4 mengutamakan musyawarah mufakat yang menghormati hak dasar warga, termasuk kebebasan menjalankan ibadah sesuai Sila ke-1.",
+    quickTip: "Musyawarah Pancasila mencari mufakat yang adil dan menghormati hak minoritas/ibadah.",
+    source: "builtin",
+  },
+
+  // 25-30: Bahasa Indonesia
+  {
+    id: "p1-twk-25",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-bahasa",
+    topicName: "Bahasa Indonesia",
+    difficulty: "reguler",
+    prompt:
+      "Manakah di antara kalimat berikut yang merupakan kalimat efektif sesuai kaidah tata bahasa Indonesia?",
+    options: [
+      { key: "A", text: "Bagi semua peserta ujian diharapkan segera memasuki ruangan tes." },
+      { key: "B", text: "Untuk mempersingkat waktu, kita langsung memulai rapat koordinasi hari ini." },
+      { key: "C", text: "Semua peserta ujian diharapkan segera memasuki ruangan tes." },
+      { key: "D", text: "Dalam pertemuan tersebut membahas tentang penataan arsip digital." },
+      { key: "E", text: "Kepada para tamu undangan dimohon untuk duduk di kursi depan." },
+    ],
+    correctOption: "C",
+    explanation:
+      "Kalimat A, D, dan E kehilangan subjek karena diawali preposisi ('bagi', 'dalam', 'kepada'), sementara opsi B mengandung frasa tidak logis 'mempersingkat waktu' (seharusnya menghemat waktu). Opsi C memiliki Subjek ('Semua peserta ujian') dan Predikat ('diharapkan') secara jelas.",
+    quickTip: "Subjek kalimat aktif tidak boleh didahului kata depan (bagi, untuk, kepada, di, dalam).",
+    source: "builtin",
+  },
+  {
+    id: "p1-twk-26",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-bahasa",
+    topicName: "Bahasa Indonesia",
+    difficulty: "reguler",
+    prompt:
+      "Pilihlah kelompok kata yang SELURUHNYA ditulis secara baku sesuai KBBI dan EYD V:",
+    options: [
+      { key: "A", text: "Aktivitas, analisis, praktik, risiko" },
+      { key: "B", text: "Aktifitas, analisa, praktek, resiko" },
+      { key: "C", text: "Aktivitas, analisa, praktik, risiko" },
+      { key: "D", text: "Jadwal, apotik, nasihat, sistem" },
+      { key: "E", text: "Antri, ubah, teknis, kuitansi" },
+    ],
+    correctOption: "A",
+    explanation:
+      "Kata baku yang benar adalah aktivitas (bukan aktifitas), analisis (bukan analisa), praktik (bukan praktek), dan risiko (bukan resiko). Pada opsi D salah pada 'apotik' (baku: apotek), dan opsi E salah pada 'antri' (baku: antre).",
+    quickTip: "Baku: aktivitas, analisis, praktik, risiko, apotek, nasihat, jadwal, antre, kuitansi.",
+    source: "builtin",
+  },
+  {
+    id: "p1-twk-27",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-bahasa",
+    topicName: "Bahasa Indonesia",
+    difficulty: "reguler",
+    prompt:
+      "Penulisan judul makalah berikut yang tepat sesuai aturan huruf kapital EYD V adalah ...",
+    options: [
+      { key: "A", text: "Penerapan Sistem Layanan Terpadu Di Wilayah Perbatasan" },
+      { key: "B", text: "Penerapan Sistem Layanan Terpadu di Wilayah Perbatasan" },
+      { key: "C", text: "Penerapan sistem layanan terpadu di wilayah perbatasan" },
+      { key: "D", text: "Penerapan Sistem Layanan Terpadu Di wilayah Perbatasan" },
+      { key: "E", text: "Penerapan Sistem Layanan Terpadu di Wilayah perbatasan" },
+    ],
+    correctOption: "B",
+    explanation:
+      "Dalam EYD V, setiap kata pada judul ditulis dengan huruf kapital awal, kecuali kata tugas (seperti di, ke, dari, dan, yang, untuk, dalam) yang tidak terletak pada posisi awal judul.",
+    quickTip: "Pada judul: semua kata kapital kecuali kata tugas di tengah ('di', 'ke', 'dari', 'dan', 'untuk', 'yang').",
+    source: "builtin",
+  },
+  {
+    id: "p1-twk-28",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-bahasa",
+    topicName: "Bahasa Indonesia",
+    difficulty: "reguler",
+    prompt:
+      "Bacalah paragraf berikut: 'Transformasi arsip kertas menjadi arsip digital mempercepat pencarian data hingga hitungan detik. Namun, proses alih media membutuhkan pengecekan kualitas pemindaian agar dokumen hukum tetap sah terbaca. Selain efisiensi ruang penyimpanan, keamanan cadangan data menjadi faktor kunci keberhasilan digitalisasi.' Gagasan utama paragraf tersebut adalah ...",
+    options: [
+      { key: "A", text: "Arsip kertas tidak lagi diperlukan oleh kantor pemerintahan." },
+      { key: "B", text: "Transformasi arsip digital mempercepat akses dengan syarat kualitas pemindaian dan keamanan cadangan data." },
+      { key: "C", text: "Alat pemindai dokumen harganya sangat mahal bagi instansi." },
+      { key: "D", text: "Dokumen hukum tidak boleh disimpan dalam bentuk kertas." },
+      { key: "E", text: "Keamanan data adalah satu-satunya tahap dalam pengarsipan." },
+    ],
+    correctOption: "B",
+    explanation:
+      "Gagasan utama merangkum keseluruhan isi paragraf: manfaat digitalisasi arsip (cepat dan hemat ruang) sekaligus syarat keberhasilannya (kualitas pemindaian dan keamanan cadangan data).",
+    quickTip: "Gagasan utama harus mencakup inti seluruh kalimat dalam paragraf, bukan rincian sempit atau klaim berlebih.",
+    source: "builtin",
+  },
+  {
+    id: "p1-twk-29",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-bahasa",
+    topicName: "Bahasa Indonesia",
+    difficulty: "reguler",
+    prompt:
+      "Manakah penulisan kata depan dan imbuhan yang tepat sesuai EYD V?",
+    options: [
+      { key: "A", text: "Buku laporan itu diletakkan diatas meja kerja setelah di periksa." },
+      { key: "B", text: "Buku laporan itu di letakkan di atas meja kerja setelah diperiksa." },
+      { key: "C", text: "Buku laporan itu diletakkan di atas meja kerja setelah diperiksa." },
+      { key: "D", text: "Buku laporan itu diletakkan diatas meja kerja setelah diperiksa." },
+      { key: "E", text: "Buku laporan itu di letakkan diatas meja kerja setelah di periksa." },
+    ],
+    correctOption: "C",
+    explanation:
+      "Imbuhan pasif 'di-' ditulis serangkai dengan kata kerja ('diletakkan', 'diperiksa'), sedangkan kata depan 'di' penunjuk tempat ditulis terpisah ('di atas').",
+    quickTip: "Di- tempat = dipisah (di atas, di kantor); di- kata kerja pasif = digabung (diletakkan, diperiksa).",
+    source: "builtin",
+  },
+  {
+    id: "p1-twk-30",
+    packId: "pack-1-skd-2026",
+    subtest: "TWK",
+    topicId: "twk-bahasa",
+    topicName: "Bahasa Indonesia",
+    difficulty: "reguler",
+    prompt:
+      "Penggunaan tanda baca koma yang tepat pada kalimat perincian berikut adalah ...",
+    options: [
+      { key: "A", text: "Peserta wajib membawa kartu ujian, KTP, dan pensil kayu." },
+      { key: "B", text: "Peserta wajib membawa kartu ujian, KTP dan pensil kayu." },
+      { key: "C", text: "Peserta wajib membawa, kartu ujian, KTP, dan pensil kayu." },
+      { key: "D", text: "Peserta wajib membawa kartu ujian KTP, dan pensil kayu." },
+      { key: "E", text: "Peserta wajib membawa kartu ujian; KTP; dan pensil kayu." },
+    ],
+    correctOption: "A",
+    explanation:
+      "Menurut EYD V, tanda koma dipakai di antara unsur-unsur dalam perincian tiga unsur atau lebih, termasuk sebelum kata hubung 'dan' pada perincian akhir (koma serial).",
+    quickTip: "Perincian 3+ unsur memakai koma sebelum kata 'dan' (A, B, dan C).",
+    source: "builtin",
+  },
+];

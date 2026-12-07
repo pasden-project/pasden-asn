@@ -1,0 +1,111 @@
+:root {
+  --color-paper: #f6f8fb;
+  --color-surface: #fdfefe;
+  --color-tint: #eef2f8;
+  --color-ink: #172033;
+  --color-ink-2: #354156;
+  --color-muted: #525d70;
+  --color-rule: #d8dfe9;
+
+  --color-navy: #1b3566;
+  --color-navy-2: #13274c;
+  --color-navy-3: #264887;
+  --color-on-navy: #f7f9fc;
+  --color-on-navy-muted: #c7d4ea;
+
+  --color-gold: #f0be46;
+  --color-gold-2: #dfab30;
+  --color-gold-tint: #fdf7e4;
+  --color-on-gold: #172033;
+
+  --color-link: #1f54ad;
+  --color-focus: #2b63c9;
+
+  --color-pass: #1c7443;
+  --color-pass-fill: #1c7443;
+  --color-pass-tint: #e8f6ee;
+
+  --color-fail: #b62b23;
+  --color-fail-tint: #fdedec;
+
+  --color-hard: #8a4318;
+  --color-hard-tint: #fdf2eb;
+  --color-very-hard: #24191a;
+  --color-very-hard-edge: #c4362e;
+  --color-very-hard-tint: #fdeded;
+
+  --shadow-card: 0 1px 2px rgba(23, 32, 51, 0.06), 0 4px 16px rgba(23, 32, 51, 0.06);
+  --shadow-featured: 0 4px 12px rgba(23, 32, 51, 0.14), 0 16px 36px rgba(23, 32, 51, 0.16);
+
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.125rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: clamp(1.5rem, 1.15rem + 1.5vw, 2.25rem);
+  --text-display: clamp(1.875rem, 1.25rem + 2.8vw, 3.35rem);
+
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  --space-4xl: 5.5rem;
+
+  --page-max: 72rem;
+  --page-gutter: clamp(1rem, 3.5vw, 2rem);
+
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-pill: 999px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 0.16s;
+}
+
+[data-theme="dark"] {
+  --color-paper: #0d1424;
+  --color-surface: #141e33;
+  --color-tint: #1c2944;
+  --color-ink: #f1f5fb;
+  --color-ink-2: #d3ddf0;
+  --color-muted: #b0bfd8;
+  --color-rule: #2c3d5e;
+
+  --color-navy: #102347;
+  --color-navy-2: #0a1833;
+  --color-navy-3: #1e3b70;
+  --color-on-navy: #f7f9fc;
+  --color-on-navy-muted: #cbd7ec;
+
+  --color-gold: #f0be46;
+  --color-gold-2: #e0ae35;
+  --color-gold-tint: #2d2514;
+  --color-on-gold: #141c2d;
+
+  --color-link: #80b4ff;
+  --color-focus: #80b4ff;
+
+  --color-pass: #3cd07d;
+  --color-pass-fill: #186a3b;
+  --color-pass-tint: #132e21;
+
+  --color-fail: #ff8a80;
+  --color-fail-tint: #35181a;
+
+  --color-hard: #8a4318;
+  --color-hard-tint: #311d12;
+  --color-very-hard: #2b1619;
+  --color-very-hard-edge: #e35d54;
+  --color-very-hard-tint: #35181a;
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.35), 0 6px 20px rgba(0, 0, 0, 0.28);
+  --shadow-featured: 0 6px 18px rgba(0, 0, 0, 0.42), 0 16px 36px rgba(0, 0, 0, 0.45);
+}
