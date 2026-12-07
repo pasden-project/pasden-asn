@@ -35,7 +35,7 @@ jobs:
 
       - name: Build production bundle for GitHub Pages
         env:
-          VITE_BASE_PATH: /skorcat-skd-2026/
+          VITE_BASE_PATH: /pasden-asn/
         run: npm run build
 
       - name: Enable SPA fallback for direct route reload
